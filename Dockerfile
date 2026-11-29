@@ -1,7 +1,7 @@
 FROM php:8.3-apache
 
 RUN apt-get update && apt-get install -y \
-    git unzip zip libzip-dev libpq-dev \
+    git unzip zip libzip-dev libpq-dev libsqlite3-dev \
     && docker-php-ext-install pdo pdo_mysql pdo_pgsql pdo_sqlite zip \
     && a2enmod rewrite
 
