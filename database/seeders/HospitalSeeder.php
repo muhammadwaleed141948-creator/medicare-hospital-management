@@ -1,15 +1,13 @@
 <?php
 
 namespace Database\Seeders;
-use Database\Seeders\DoctorsSeeder;
+
 use Illuminate\Database\Seeder;
 use App\Models\Doctor;
 
 class DoctorsSeeder extends Seeder
 {
-    public function run($this->call([
-                            DoctorsSeeder::class,
-                        ]);): void
+    public function run(): void
     {
         $doctors = [
             [
